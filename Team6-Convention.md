@@ -15,7 +15,7 @@
 | 리팩토링   | refactor | `refactor/#10` |
 | 테스트    | test     | `test/#15`   |
 | CI/CD  | ci       | `ci/#20`   |
-| Chore | chore       | `chore/#21`   |
+| 기타 | chore       | `chore/#21`   |
 
 > [!TIP]
 > 브랜치 이름에는 #21과 같은 숫자는 issue number 를 기준으로 합니다.
